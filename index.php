@@ -19,29 +19,75 @@ $cf7ClassStatus = match ($formStatus) {
 <head>
 	<meta charset="UTF-8" />
 	<meta name="viewport" content="width=device-width, initial-scale=1" />
-	<title>Abhishek Patel, CPA, PLLC &#8211; Abhishek Patel, CPA, PLLC</title>
-<meta name='robots' content='max-image-preview:large' />
+	<title>Abhishek Patel, CPA, PLLC &#8211; Certified Public Accountant | Houston &amp; Tomball, TX</title>
+<meta name="description" content="Abhishek Patel, CPA, PLLC is a licensed Texas CPA firm serving Tomball and Houston, TX with tax preparation &amp; planning, IRS representation, bookkeeping, payroll, financial statements, and accounting software implementation." />
+<meta name="keywords" content="Abhishek Patel CPA, CPA Tomball TX, CPA Houston TX, Tax Preparation Houston, IRS Representation, Bookkeeping Services, Business Formation CPA, Accounting Software Implementation" />
+<meta name="author" content="Abhishek Patel, CPA, PLLC" />
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+<meta name="theme-color" content="#38383B" />
+<link rel="canonical" href="./" />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:site_name" content="Abhishek Patel, CPA, PLLC" />
+<meta property="og:title" content="Abhishek Patel, CPA, PLLC | CPA Firm in Tomball &amp; Houston, TX" />
+<meta property="og:description" content="Serving with Integrity &amp; Excellence. Tax Preparation &amp; Planning, IRS Representation, Accounting &amp; Bookkeeping, Payroll, and Business Consultation in Houston &amp; Tomball, TX." />
+<meta property="og:url" content="https://apcpa.us/" />
+<meta property="og:image" content="wp-content/uploads/2023/09/pexels-matthew-twin-9313987-1.jpg" />
+<meta property="og:image:alt" content="Abhishek Patel, CPA, PLLC — Houston &amp; Tomball, Texas" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Abhishek Patel, CPA, PLLC | CPA Firm in Tomball &amp; Houston, TX" />
+<meta name="twitter:description" content="Licensed Texas CPA firm providing tax preparation, IRS representation, bookkeeping, payroll, and financial advisory in Houston &amp; Tomball, TX." />
+<meta name="twitter:image" content="wp-content/uploads/2023/09/pexels-matthew-twin-9313987-1.jpg" />
+<link rel="preconnect" href="https://assets.calendly.com" crossorigin />
+<link rel="dns-prefetch" href="https://maps.google.com" />
+<link rel="preload" as="image" href="wp-content/uploads/2023/09/pexels-matthew-twin-9313987-1.jpg" fetchpriority="high" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AccountingService",
+  "name": "Abhishek Patel, CPA, PLLC",
+  "description": "Certified Public Accountant licensed in Texas offering tax preparation & planning, IRS representation, accounting & bookkeeping, business formations, payroll, financial statements, and accounting software implementation.",
+  "url": "https://apcpa.us/",
+  "telephone": "+1-860-984-2150",
+  "email": "apatel@apcpa.us",
+  "image": "wp-content/uploads/2023/09/Abhishek-image.png",
+  "logo": "wp-content/uploads/elementor/thumbs/Abhishek-Pate-qey0d5hnbkg0rjubmk1jy12531q6iug8rg4sb5uu3s.png",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "13314 Columbia Key Dr",
+    "addressLocality": "Tomball",
+    "addressRegion": "TX",
+    "postalCode": "77377",
+    "addressCountry": "US"
+  },
+  "areaServed": ["Tomball, TX", "Houston, TX", "Texas"],
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "opens": "09:00",
+      "closes": "17:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Saturday", "Sunday"],
+      "opens": "10:00",
+      "closes": "18:00"
+    }
+  ],
+  "sameAs": [
+    "https://www.linkedin.com/in/abhishek-patel-cpa-msat-81194823"
+  ]
+}
+</script>
+<link rel="alternate" type="application/rss+xml" title="Abhishek Patel, CPA, PLLC &raquo; Feed" href="https://apcpa.us/index.php/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Abhishek Patel, CPA, PLLC &raquo; Comments Feed" href="https://apcpa.us/index.php/comments/feed/" />
 <style id="wp-img-auto-sizes-contain-inline-css">
 img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 /*# sourceURL=wp-img-auto-sizes-contain-inline-css */
 </style>
  
 <link rel='stylesheet' id='hfe-widgets-style-css' href='wp-content/plugins/header-footer-elementor/inc/widgets-css/frontend.css?ver=2.9.8' media='all' />
-<style id="wp-emoji-styles-inline-css">
-
-	img.wp-smiley, img.emoji {
-		display: inline !important;
-		border: none !important;
-		box-shadow: none !important;
-		height: 1em !important;
-		width: 1em !important;
-		margin: 0 0.07em !important;
-		vertical-align: -0.1em !important;
-		background: none !important;
-		padding: 0 !important;
-	}
-/*# sourceURL=wp-emoji-styles-inline-css */
-</style>
 <style id="global-styles-inline-css">
 :root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--text-shadow--light: 0.05em 0.05em 0.1em rgba(0, 0, 0, 0.3);--wp--preset--text-shadow--strong: 0.1em 0.1em 0.25em rgba(0, 0, 0, 0.5);--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:root { --wp--style--global--content-size: 800px;--wp--style--global--wide-size: 1200px; }:where(body) { margin: 0; }.wp-site-blocks > .alignleft { float: left; margin-right: 2em; }.wp-site-blocks > .alignright { float: right; margin-left: 2em; }.wp-site-blocks > .aligncenter { justify-content: center; margin-left: auto; margin-right: auto; }:where(.wp-site-blocks) > * { margin-block-start: 24px; margin-block-end: 0; }:where(.wp-site-blocks) > :first-child { margin-block-start: 0; }:where(.wp-site-blocks) > :last-child { margin-block-end: 0; }:root { --wp--style--block-gap: 24px; }:root :where(.is-layout-flow) > :first-child{margin-block-start: 0;}:root :where(.is-layout-flow) > :last-child{margin-block-end: 0;}:root :where(.is-layout-flow) > *{margin-block-start: 24px;margin-block-end: 0;}:root :where(.is-layout-constrained) > :first-child{margin-block-start: 0;}:root :where(.is-layout-constrained) > :last-child{margin-block-end: 0;}:root :where(.is-layout-constrained) > *{margin-block-start: 24px;margin-block-end: 0;}:root :where(.is-layout-flex){gap: 24px;}:root :where(.is-layout-grid){gap: 24px;}.is-layout-flow > .alignleft{float: left;margin-left: 0;margin-right: 2em;}.is-layout-flow > .alignright{float: right;margin-left: 2em;margin-right: 0;}.is-layout-flow > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignleft{float: left;margin-left: 0;margin-right: 2em;}.is-layout-constrained > .alignright{float: right;margin-left: 2em;margin-right: 0;}.is-layout-constrained > .aligncenter{margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > :where(:not(.alignleft):not(.alignright):not(.alignfull)){max-width: var(--wp--style--global--content-size);margin-left: auto !important;margin-right: auto !important;}.is-layout-constrained > .alignwide{max-width: var(--wp--style--global--wide-size);}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}.has-light-text-shadow{text-shadow: var(--wp--preset--text-shadow--light) !important;}.has-strong-text-shadow{text-shadow: var(--wp--preset--text-shadow--strong) !important;}
 :root :where(.wp-block-icon svg){width: 24px;}
@@ -65,20 +111,10 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 <link rel='stylesheet' id='qi-addons-for-elementor-grid-style-css' href='wp-content/plugins/qi-addons-for-elementor/assets/css/grid.min.css?ver=1.11.5' media='all' />
 <link rel='stylesheet' id='qi-addons-for-elementor-helper-parts-style-css' href='wp-content/plugins/qi-addons-for-elementor/assets/css/helper-parts.min.css?ver=1.11.5' media='all' />
 <link rel='stylesheet' id='qi-addons-for-elementor-style-css' href='wp-content/plugins/qi-addons-for-elementor/assets/css/main.min.css?ver=1.11.5' media='all' />
-<link rel='stylesheet' id='htbbootstrap-css' href='wp-content/plugins/ht-mega-for-elementor/assets/css/htbbootstrap.css?ver=3.2.10' media='all' />
 <link rel='stylesheet' id='font-awesome-css' href='wp-content/plugins/elementor/assets/lib/font-awesome/css/font-awesome.min.css?ver=4.7.0' media='all' />
-<link rel='stylesheet' id='htmega-animation-css' href='wp-content/plugins/ht-mega-for-elementor/assets/css/animation.css?ver=3.2.10' media='all' />
-<link rel='stylesheet' id='htmega-keyframes-css' href='wp-content/plugins/ht-mega-for-elementor/assets/css/htmega-keyframes.css?ver=3.2.10' media='all' />
-<link rel='stylesheet' id='htmega-global-style-min-css' href='wp-content/plugins/ht-mega-for-elementor/assets/css/htmega-global-style.min.css?ver=3.2.10' media='all' />
 <link rel='stylesheet' id='hello-elementor-css' href='wp-content/themes/hello-elementor/assets/css/reset.css?ver=3.5.2' media='all' />
 <link rel='stylesheet' id='hello-elementor-theme-style-css' href='wp-content/themes/hello-elementor/assets/css/theme.css?ver=3.5.2' media='all' />
 <link rel='stylesheet' id='hello-elementor-header-footer-css' href='wp-content/themes/hello-elementor/assets/css/header-footer.css?ver=3.5.2' media='all' />
-<link rel='stylesheet' id='hfe-elementor-icons-css' href='wp-content/plugins/elementor/assets/lib/eicons/css/elementor-icons.min.css?ver=5.34.0' media='all' />
-<link rel='stylesheet' id='hfe-icons-list-css' href='wp-content/plugins/elementor/assets/css/widget-icon-list.min.css?ver=3.24.3' media='all' />
-<link rel='stylesheet' id='hfe-social-icons-css' href='wp-content/plugins/elementor/assets/css/widget-social-icons.min.css?ver=3.24.0' media='all' />
-<link rel='stylesheet' id='hfe-social-share-icons-brands-css' href='wp-content/plugins/elementor/assets/lib/font-awesome/css/brands.css?ver=5.15.3' media='all' />
-<link rel='stylesheet' id='hfe-social-share-icons-fontawesome-css' href='wp-content/plugins/elementor/assets/lib/font-awesome/css/fontawesome.css?ver=5.15.3' media='all' />
-<link rel='stylesheet' id='hfe-nav-menu-icons-css' href='wp-content/plugins/elementor/assets/lib/font-awesome/css/solid.css?ver=5.15.3' media='all' />
 <link rel='stylesheet' id='local-google-fonts-css' href='assets/css/google-fonts.css' media='all' />
 
 
@@ -87,13 +123,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 <link rel='stylesheet' id='elementor-icons-fa-solid-css' href='wp-content/plugins/elementor/assets/lib/font-awesome/css/solid.min.css?ver=5.15.3' media='all' />
 <link rel='stylesheet' id='elementor-icons-fa-regular-css' href='wp-content/plugins/elementor/assets/lib/font-awesome/css/regular.min.css?ver=5.15.3' media='all' />
 <link rel='stylesheet' id='elementor-icons-fa-brands-css' href='wp-content/plugins/elementor/assets/lib/font-awesome/css/brands.min.css?ver=5.15.3' media='all' />
-<script id="jquery-core-js" src="wp-includes/js/jquery/jquery.min.js?ver=3.7.1"></script>
-<script id="jquery-migrate-js" src="wp-includes/js/jquery/jquery-migrate.min.js?ver=3.6.0"></script>
-<script id="jquery-js-after">
-!function($){"use strict";$(document).ready(function(){$(this).scrollTop()>100&&$(".hfe-scroll-to-top-wrap").removeClass("hfe-scroll-to-top-hide"),$(window).scroll(function(){$(this).scrollTop()<100?$(".hfe-scroll-to-top-wrap").fadeOut(300):$(".hfe-scroll-to-top-wrap").fadeIn(300)}),$(".hfe-scroll-to-top-wrap").on("click",function(){$("html, body").animate({scrollTop:0},300);return!1})})}(jQuery);
-!function($){'use strict';$(document).ready(function(){var bar=$('.hfe-reading-progress-bar');if(!bar.length)return;$(window).on('scroll',function(){var s=$(window).scrollTop(),d=$(document).height()-$(window).height(),p=d? s/d*100:0;bar.css('width',p+'%')});});}(jQuery);
-//# sourceURL=jquery-js-after
-</script>
+
 <meta name="generator" content="WordPress 7.2" />
 <!-- HFCM by 99 Robots - Snippet # 1: Schedule Free Consultation -->
 <!-- Calendly badge widget begin -->
@@ -147,6 +177,7 @@ div.wpcf7 label {
   background-repeat: no-repeat;
 }
 </style>
+<link rel='stylesheet' id='apcpa-mobile-seo-fixes-css' href='assets/css/mobile-seo-fixes.css' media='all' />
 </head>
 
 <body class="home wp-singular page-template page-template-elementor_header_footer page page-id-34 wp-embed-responsive wp-theme-hello-elementor ehf-header ehf-footer ehf-template-hello-elementor ehf-stylesheet-hello-elementor qodef-qi--no-touch qi-addons-for-elementor-1.11.5 hello-elementor-default elementor-default elementor-template-full-width elementor-kit-7 elementor-page elementor-page-34">
@@ -169,7 +200,7 @@ div.wpcf7 label {
 													<a data-elementor-open-lightbox=""  class='elementor-clickable' href="./">
 							<div class="hfe-site-logo-set">           
 				<div class="hfe-site-logo-container">
-									<img class="hfe-site-logo-img elementor-animation-"  src="wp-content/uploads/elementor/thumbs/Abhishek-Pate-qey0d5hnbkg0rjubmk1jy12531q6iug8rg4sb5uu3s.png" alt="Abhishek Patel CPA houston"/>
+									<img class="hfe-site-logo-img elementor-animation-" width="100" height="100" decoding="async" fetchpriority="high" src="wp-content/uploads/elementor/thumbs/Abhishek-Pate-qey0d5hnbkg0rjubmk1jy12531q6iug8rg4sb5uu3s.png" alt="Abhishek Patel, CPA, PLLC Logo"/>
 				</div>
 			</div>
 							</a>
@@ -206,6 +237,7 @@ div.wpcf7 label {
 				</div>
 				</header>
 
+			<main id="content">
 			<div data-elementor-type="wp-page" data-elementor-id="34" class="elementor elementor-34">
 						<section class="elementor-section elementor-top-section elementor-element elementor-element-5ed9a71d elementor-section-height-full elementor-section-content-bottom elementor-section-boxed elementor-section-height-default elementor-section-items-middle" data-id="5ed9a71d" data-element_type="section" data-e-type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
 							<div class="elementor-background-overlay"></div>
@@ -275,7 +307,7 @@ div.wpcf7 label {
 			<div class="elementor-widget-wrap elementor-element-populated">
 						<div class="elementor-element elementor-element-9db11a4 elementor-widget elementor-widget-heading" data-id="9db11a4" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
 				<div class="elementor-widget-container">
-					<h1 class="elementor-heading-title elementor-size-default">Schedule free consultation</h1>				</div>
+					<h2 class="elementor-heading-title elementor-size-default">Schedule free consultation</h2>				</div>
 				</div>
 				<div class="elementor-element elementor-element-66fbeca elementor-widget elementor-widget-heading" data-id="66fbeca" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
 				<div class="elementor-widget-container">
@@ -289,7 +321,6 @@ div.wpcf7 label {
 				<div class="elementor-widget-container">
 							<div class="elementor-shortcode"><!-- Calendly inline widget begin -->
 <div class="calendly-inline-widget" data-url="https://calendly.com/apcpaus/free-consultation?hide_event_type_details=1&hide_gdpr_banner=1" style="min-width:320px;height:700px;"></div>
-<script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js" async></script>
 <!-- Calendly inline widget end --></div>
 						</div>
 				</div>
@@ -299,7 +330,7 @@ div.wpcf7 label {
 			<div class="elementor-widget-wrap elementor-element-populated">
 						<div class="elementor-element elementor-element-79a12c2 elementor-widget elementor-widget-heading" data-id="79a12c2" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
 				<div class="elementor-widget-container">
-					<h1 class="elementor-heading-title elementor-size-default">Send us a message</h1>				</div>
+					<h2 class="elementor-heading-title elementor-size-default">Send us a message</h2>				</div>
 				</div>
 				<div class="elementor-element elementor-element-6e95ca6 elementor-list-item-link-inline elementor-icon-list--layout-traditional elementor-widget elementor-widget-icon-list" data-id="6e95ca6" data-element_type="widget" data-e-type="widget" data-widget_type="icon-list.default">
 				<div class="elementor-widget-container">
@@ -313,7 +344,7 @@ div.wpcf7 label {
 											</a>
 									</li>
 								<li class="elementor-icon-list-item">
-											<a href="mailto:%20apatel@apcpa.us" target="_blank">
+											<a href="mailto:apatel@apcpa.us" target="_blank" rel="noopener noreferrer">
 
 												<span class="elementor-icon-list-icon">
 							<i aria-hidden="true" class="fas fa-mail-bulk"></i>						</span>
@@ -424,6 +455,7 @@ div.wpcf7 label {
 		</section>
 				</div>
 		
+		</main>
 		<footer itemtype="https://schema.org/WPFooter" itemscope="itemscope" id="colophon" role="contentinfo">
 			<div class='footer-width-fixer'><style>.elementor-440 .elementor-element.elementor-element-6038d65 > .elementor-container > .elementor-column > .elementor-widget-wrap{align-content:center;align-items:center;}.elementor-440 .elementor-element.elementor-element-6038d65:not(.elementor-motion-effects-element-type-background), .elementor-440 .elementor-element.elementor-element-6038d65 > .elementor-motion-effects-container > .elementor-motion-effects-layer{background-color:#38383B;}.elementor-440 .elementor-element.elementor-element-6038d65{transition:background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;margin-top:0px;margin-bottom:0px;padding:50px 50px 50px 50px;}.elementor-440 .elementor-element.elementor-element-6038d65 > .elementor-background-overlay{transition:background 0.3s, border-radius 0.3s, opacity 0.3s;}.elementor-widget-image .widget-image-caption{color:var( --e-global-color-text );font-family:var( --e-global-typography-text-font-family ), Sans-serif;font-size:var( --e-global-typography-text-font-size );font-weight:var( --e-global-typography-text-font-weight );text-transform:var( --e-global-typography-text-text-transform );font-style:var( --e-global-typography-text-font-style );text-decoration:var( --e-global-typography-text-text-decoration );line-height:var( --e-global-typography-text-line-height );letter-spacing:var( --e-global-typography-text-letter-spacing );}.elementor-440 .elementor-element.elementor-element-ca528aa{width:var( --container-widget-width, 43.998% );max-width:43.998%;--container-widget-width:43.998%;--container-widget-flex-grow:0;}.elementor-widget-text-editor{font-family:var( --e-global-typography-text-font-family ), Sans-serif;font-size:var( --e-global-typography-text-font-size );font-weight:var( --e-global-typography-text-font-weight );text-transform:var( --e-global-typography-text-text-transform );font-style:var( --e-global-typography-text-font-style );text-decoration:var( --e-global-typography-text-text-decoration );line-height:var( --e-global-typography-text-line-height );letter-spacing:var( --e-global-typography-text-letter-spacing );color:var( --e-global-color-text );}.elementor-widget-text-editor.elementor-drop-cap-view-stacked .elementor-drop-cap{background-color:var( --e-global-color-primary );}.elementor-widget-text-editor.elementor-drop-cap-view-framed .elementor-drop-cap, .elementor-widget-text-editor.elementor-drop-cap-view-default .elementor-drop-cap{color:var( --e-global-color-primary );border-color:var( --e-global-color-primary );}.elementor-440 .elementor-element.elementor-element-38c8651 > .elementor-widget-container{margin:1px 1px 1px 1px;padding:0px 0px 0px 0px;}.elementor-440 .elementor-element.elementor-element-38c8651{font-family:"Montserrat", Sans-serif;font-size:22px;font-weight:700;text-transform:none;font-style:normal;text-decoration:none;line-height:1.5em;letter-spacing:0px;color:#EEF0F2;}.elementor-440 .elementor-element.elementor-element-2d744ae{font-family:"Montserrat", Sans-serif;font-size:16px;font-weight:300;text-transform:none;font-style:normal;text-decoration:none;line-height:1em;letter-spacing:0px;color:#F2F4F7;}.elementor-440 .elementor-element.elementor-element-397a925{--grid-template-columns:repeat(0, auto);--grid-column-gap:5px;--grid-row-gap:0px;}.elementor-440 .elementor-element.elementor-element-397a925 .elementor-widget-container{text-align:left;}.elementor-440 .elementor-element.elementor-element-6ffd0f2{font-family:"Montserrat", Sans-serif;font-size:8px;font-weight:300;text-transform:none;font-style:normal;text-decoration:none;line-height:1.5em;letter-spacing:0px;color:#F2F5F9;}@media(max-width:1024px){.elementor-widget-image .widget-image-caption{font-size:var( --e-global-typography-text-font-size );line-height:var( --e-global-typography-text-line-height );letter-spacing:var( --e-global-typography-text-letter-spacing );}.elementor-widget-text-editor{font-size:var( --e-global-typography-text-font-size );line-height:var( --e-global-typography-text-line-height );letter-spacing:var( --e-global-typography-text-letter-spacing );}.elementor-440 .elementor-element.elementor-element-38c8651{font-size:14px;}.elementor-440 .elementor-element.elementor-element-2d744ae{font-size:14px;}.elementor-440 .elementor-element.elementor-element-6ffd0f2{font-size:14px;}}@media(max-width:767px){.elementor-widget-image .widget-image-caption{font-size:var( --e-global-typography-text-font-size );line-height:var( --e-global-typography-text-line-height );letter-spacing:var( --e-global-typography-text-letter-spacing );}.elementor-widget-text-editor{font-size:var( --e-global-typography-text-font-size );line-height:var( --e-global-typography-text-line-height );letter-spacing:var( --e-global-typography-text-letter-spacing );}.elementor-440 .elementor-element.elementor-element-38c8651{font-size:16px;}}</style>		<div data-elementor-type="wp-post" data-elementor-id="440" class="elementor elementor-440">
 						<section class="elementor-section elementor-top-section elementor-element elementor-element-6038d65 elementor-section-content-middle elementor-section-boxed elementor-section-height-default elementor-section-height-default" data-id="6038d65" data-element_type="section" data-e-type="section" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
@@ -432,7 +464,7 @@ div.wpcf7 label {
 			<div class="elementor-widget-wrap elementor-element-populated">
 						<div class="elementor-element elementor-element-ca528aa elementor-widget__width-initial elementor-widget elementor-widget-image" data-id="ca528aa" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
 				<div class="elementor-widget-container">
-															<img alt="AP cpa houston" class="attachment-medium size-medium wp-image-1165" height="300" sizes="(max-width: 300px) 100vw, 300px" src="wp-content/uploads/2023/08/PHOTO-2023-10-05-22-08-20-300x300.jpg" srcset="wp-content/uploads/2023/08/PHOTO-2023-10-05-22-08-20-300x300.jpg 300w, wp-content/uploads/2023/08/PHOTO-2023-10-05-22-08-20-150x150.jpg 150w, wp-content/uploads/2023/08/PHOTO-2023-10-05-22-08-20.jpg 555w" width="300">															</div>
+															<img alt="Scan QR code for Abhishek Patel CPA digital business card" loading="lazy" decoding="async" class="attachment-medium size-medium wp-image-1165" height="300" sizes="(max-width: 300px) 100vw, 300px" src="wp-content/uploads/2023/08/PHOTO-2023-10-05-22-08-20-300x300.jpg" srcset="wp-content/uploads/2023/08/PHOTO-2023-10-05-22-08-20-300x300.jpg 300w, wp-content/uploads/2023/08/PHOTO-2023-10-05-22-08-20-150x150.jpg 150w, wp-content/uploads/2023/08/PHOTO-2023-10-05-22-08-20.jpg 555w" width="300">															</div>
 				</div>
 				<div class="elementor-element elementor-element-38c8651 elementor-widget elementor-widget-text-editor" data-id="38c8651" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
 				<div class="elementor-widget-container">
@@ -446,7 +478,7 @@ div.wpcf7 label {
 				<div class="elementor-widget-container">
 							<div class="elementor-social-icons-wrapper elementor-grid">
 							<span class="elementor-grid-item">
-					<a class="elementor-icon elementor-social-icon elementor-social-icon-linkedin elementor-animation-grow elementor-repeater-item-9c211d6" href="https://www.linkedin.com/in/abhishek-patel-cpa-msat-81194823" target="_blank">
+					<a class="elementor-icon elementor-social-icon elementor-social-icon-linkedin elementor-animation-grow elementor-repeater-item-9c211d6" href="https://www.linkedin.com/in/abhishek-patel-cpa-msat-81194823" target="_blank" rel="noopener noreferrer" aria-label="Abhishek Patel on LinkedIn">
 						<span class="elementor-screen-only">Linkedin</span>
 						<i aria-hidden="true" class="fab fa-linkedin"></i>					</a>
 				</span>
@@ -511,6 +543,13 @@ div.wpcf7 label {
 <link rel='stylesheet' id='widget-social-icons-css' href='wp-content/plugins/elementor/assets/css/widget-social-icons.min.css?ver=4.4.3' media='all' />
 <link rel='stylesheet' id='e-apple-webkit-css' href='wp-content/plugins/elementor/assets/css/conditionals/apple-webkit.min.css?ver=4.4.3' media='all' />
 <link rel='stylesheet' id='widget-google_maps-css' href='wp-content/plugins/elementor/assets/css/widget-google_maps.min.css?ver=4.4.3' media='all' />
+<script id="jquery-core-js" src="https://apcpa.us/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"></script>
+<script id="jquery-migrate-js" src="https://apcpa.us/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.6.0"></script>
+<script id="jquery-js-after">
+!function($){"use strict";$(document).ready(function(){$(this).scrollTop()>100&&$(".hfe-scroll-to-top-wrap").removeClass("hfe-scroll-to-top-hide"),$(window).scroll(function(){$(this).scrollTop()<100?$(".hfe-scroll-to-top-wrap").fadeOut(300):$(".hfe-scroll-to-top-wrap").fadeIn(300)}),$(".hfe-scroll-to-top-wrap").on("click",function(){$("html, body").animate({scrollTop:0},300);return!1})})}(jQuery);
+!function($){'use strict';$(document).ready(function(){var bar=$('.hfe-reading-progress-bar');if(!bar.length)return;$(window).on('scroll',function(){var s=$(window).scrollTop(),d=$(document).height()-$(window).height(),p=d? s/d*100:0;bar.css('width',p+'%')});});}(jQuery);
+//# sourceURL=jquery-js-after
+</script>
 <script id="wp-hooks-js" src="wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255"></script>
 <script id="wp-i18n-js" src="wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216"></script>
 <script id="wp-i18n-js-after">
@@ -547,17 +586,7 @@ var qodefQiAddonsGlobal = {"vars":{"adminBarHeight":0,"iconArrowLeft":"\u003Csvg
 //# sourceURL=qi-addons-for-elementor-script-js-extra
 </script>
 <script id="qi-addons-for-elementor-script-js" src="wp-content/plugins/qi-addons-for-elementor/assets/js/main.min.js?ver=1.11.5"></script>
-<script id="htmega-popper-js" src="wp-content/plugins/ht-mega-for-elementor/assets/js/popper.min.js?ver=3.2.10"></script>
-<script id="htbbootstrap-js" src="wp-content/plugins/ht-mega-for-elementor/assets/js/htbbootstrap.js?ver=3.2.10"></script>
-<script id="waypoints-js" src="wp-content/plugins/ht-mega-for-elementor/assets/js/waypoints.js?ver=3.2.10"></script>
-<script id="magnifier-js" src="wp-content/plugins/ht-mega-for-elementor/assets/js/magnifier.js?ver=3.2.10"></script>
-<script id="htmega-widgets-scripts-min-js-extra">
-var HTMEGAF = {"elementorpro":"","buttion_area_text_next":"Next","buttion_area_text_prev":"Previous"};
-//# sourceURL=htmega-widgets-scripts-min-js-extra
-</script>
-<script id="htmega-widgets-scripts-min-js" src="wp-content/plugins/ht-mega-for-elementor/assets/js/htmega-widgets-active.min.js?ver=3.2.10"></script>
 <script id="hello-theme-frontend-js" src="wp-content/themes/hello-elementor/assets/js/hello-frontend.js?ver=3.5.2"></script>
-<script id="wp-polyfill-js" src="wp-includes/js/dist/vendor/wp-polyfill.min.js?ver=3.15.0"></script>
 <script id="qi-addons-for-elementor-elementor-js" src="wp-content/plugins/qi-addons-for-elementor/inc/plugins/elementor/assets/js/elementor.min.js?ver=7.2"></script>
 </body>
 </html> 

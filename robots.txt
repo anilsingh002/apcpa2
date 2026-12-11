@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /data/
+Disallow: /contact-handler.php
+
+Sitemap: https://apcpa.us/sitemap.xml

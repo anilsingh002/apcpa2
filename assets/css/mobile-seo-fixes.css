@@ -1,0 +1,272 @@
+/* Mobile responsiveness & accessibility refinements (<=1024px / <=767px) without altering desktop layout */
+
+html,
+body {
+  overflow-x: clip;
+  max-width: 100%;
+}
+
+main#content {
+  display: block;
+}
+
+/* Improve form UX & prevent iOS zoom on input focus */
+.qodef-qi-contact-form-7 input[type="text"],
+.qodef-qi-contact-form-7 input[type="email"],
+.qodef-qi-contact-form-7 input[type="tel"],
+.qodef-qi-contact-form-7 textarea {
+  font-size: 16px;
+  min-height: 44px;
+  box-sizing: border-box;
+  border-radius: 4px;
+}
+
+.qodef-qi-contact-form-7 input[type="submit"] {
+  min-height: 46px;
+  cursor: pointer;
+}
+
+.qodef-qi-contact-form-7 .wpcf7-list-item label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 36px;
+  cursor: pointer;
+}
+
+@media (max-width: 1024px) {
+  .elementor-34 .elementor-element.elementor-element-0511338 {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .elementor-34 .elementor-element.elementor-element-e100cf7 {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 767px) {
+  /* Header: keep logo, firm info, and Client Login button aligned without overflow */
+  .elementor-630 .elementor-element.elementor-element-9528fc7 {
+    padding: 10px 8px;
+  }
+
+  .elementor-630 .elementor-element.elementor-element-9528fc7 > .elementor-container {
+    flex-wrap: nowrap;
+    align-items: center;
+  }
+
+  .elementor-630 .elementor-element.elementor-element-1113f69 {
+    width: 18% !important;
+  }
+
+  .elementor-630 .elementor-element.elementor-element-22ff099 {
+    width: 50% !important;
+  }
+
+  .elementor-630 .elementor-element.elementor-element-9322b4f {
+    width: 32% !important;
+  }
+
+  .elementor-630 .elementor-element.elementor-element-90ba1a4 {
+    width: 100% !important;
+    max-width: 100% !important;
+    font-size: 12px !important;
+    letter-spacing: 0.6px !important;
+    line-height: 1.25em !important;
+  }
+
+  .elementor-630 .elementor-element.elementor-element-90ba1a4 p {
+    margin-bottom: 4px;
+  }
+
+  .elementor-630 .elementor-element.elementor-element-4191f7d {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  .elementor-630 .elementor-element.elementor-element-4191f7d .elementor-button {
+    padding: 10px 12px;
+    font-size: 12px;
+    min-height: 40px;
+    white-space: nowrap;
+  }
+
+  /* Hero section: fix negative margins & right offset causing horizontal overflow */
+  .elementor-34 .elementor-element.elementor-element-5ed9a71d {
+    min-height: auto;
+    padding: 12px 0 24px;
+  }
+
+  .elementor-34 .elementor-element.elementor-element-1ac2810a > .elementor-element-populated {
+    margin: 12px 15px !important;
+    padding: 180px 20px 28px !important;
+  }
+
+  .elementor-34 .elementor-element.elementor-element-1ac2810a > .elementor-widget-wrap > .elementor-widget:not(.elementor-widget__width-auto):not(.elementor-widget__width-initial):not(:last-child):not(.elementor-absolute) {
+    margin-block-end: 12px !important;
+  }
+
+  .elementor-34 .elementor-element.elementor-element-bd8f959 {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  .elementor-34 .elementor-element.elementor-element-bd8f959 > .elementor-widget-container {
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .elementor-34 .elementor-element.elementor-element-bd8f959 .elementor-heading-title {
+    font-size: clamp(32px, 9vw, 44px) !important;
+    line-height: 1.08em !important;
+  }
+
+  .elementor-34 .elementor-element.elementor-element-e100cf7 {
+    position: static !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    font-size: 16px !important;
+  }
+
+  .elementor-34 .elementor-element.elementor-element-e100cf7 > .elementor-widget-container {
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .elementor-34 .elementor-element.elementor-element-79832e5 {
+    width: calc(100% - 30px) !important;
+    margin: 8px auto 0 !important;
+  }
+
+  .elementor-34 .elementor-element.elementor-element-79832e5 > .elementor-element-populated {
+    margin: 0 !important;
+    padding: 18px 16px !important;
+  }
+
+  .elementor-34 .elementor-element.elementor-element-cc4cfac {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  .elementor-34 .elementor-element.elementor-element-cc4cfac > .elementor-widget-container {
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  /* Consultation & Contact section */
+  .elementor-34 .elementor-element.elementor-element-cdadff1 {
+    margin-top: 12px;
+    margin-bottom: 12px;
+  }
+
+  .elementor-34 .elementor-element.elementor-element-0ead98f > .elementor-element-populated,
+  .elementor-34 .elementor-element.elementor-element-a605e8b > .elementor-element-populated {
+    padding: 24px 16px !important;
+  }
+
+  .elementor-34 .elementor-element.elementor-element-9db11a4 > .elementor-widget-container,
+  .elementor-34 .elementor-element.elementor-element-66fbeca > .elementor-widget-container,
+  .elementor-34 .elementor-element.elementor-element-cd93538 > .elementor-widget-container,
+  .elementor-34 .elementor-element.elementor-element-79a12c2 > .elementor-widget-container,
+  .elementor-34 .elementor-element.elementor-element-6e95ca6 > .elementor-widget-container {
+    margin: 0 0 12px 0 !important;
+    padding: 0 !important;
+  }
+
+  .elementor-34 .elementor-element.elementor-element-9db11a4 .elementor-heading-title,
+  .elementor-34 .elementor-element.elementor-element-79a12c2 .elementor-heading-title {
+    font-size: clamp(32px, 8.5vw, 44px) !important;
+    line-height: 1.08em !important;
+  }
+
+  .elementor-34 .elementor-element.elementor-element-0511338 {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  .elementor-34 .elementor-element.elementor-element-0511338 > .elementor-widget-container {
+    margin: 8px 0 0 0 !important;
+    padding: 0 !important;
+  }
+
+  .calendly-inline-widget {
+    min-width: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: 620px !important;
+  }
+
+  .elementor-34 .elementor-element.elementor-element-2328500 > .elementor-widget-container {
+    padding: 8px 0 0 0 !important;
+  }
+
+  /* About Me section: prevent -133px overlap on mobile */
+  .elementor-34 .elementor-element.elementor-element-42195064 {
+    margin-top: 28px !important;
+    margin-bottom: 16px !important;
+  }
+
+  .elementor-34 .elementor-element.elementor-element-52351bb {
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+    padding: 0 15px 36px !important;
+  }
+
+  .elementor-34 .elementor-element.elementor-element-2ce54bb6 > .elementor-element-populated {
+    margin: 0 0 20px 0 !important;
+  }
+
+  .elementor-34 .elementor-element.elementor-element-6a8e3d18 {
+    --spacer-size: 380px !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  .elementor-34 .elementor-element.elementor-element-6a8e3d18 > .elementor-widget-container {
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .elementor-34 .elementor-element.elementor-element-795cfde5 > .elementor-element-populated {
+    margin: 0 !important;
+    padding: 24px 18px !important;
+  }
+
+  .elementor-34 .elementor-element.elementor-element-1d70af2b {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  .elementor-34 .elementor-element.elementor-element-1d70af2b > .elementor-widget-container {
+    padding: 8px 0 18px !important;
+  }
+
+  .elementor-34 .elementor-element.elementor-element-d831bf8 > .elementor-widget-container {
+    padding: 12px 8px 4px !important;
+  }
+
+  .elementor-34 .elementor-element.elementor-element-e9564fc {
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+    padding: 0 !important;
+  }
+
+  /* Footer */
+  .elementor-440 .elementor-element.elementor-element-6038d65 {
+    padding: 32px 18px 72px !important;
+  }
+
+  .elementor-440 .elementor-element.elementor-element-ca528aa {
+    width: 180px !important;
+    max-width: 60% !important;
+  }
+
+  .elementor-440 .elementor-element.elementor-element-2d744ae {
+    line-height: 1.4em !important;
+  }
+
+  .elementor-widget-google_maps iframe {
+    height: 260px !important;
+  }
+}

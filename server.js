@@ -2,6 +2,7 @@ const http = require('http');
 const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
+const zlib = require('zlib');
 
 const ROOT = __dirname;
 const PORT = Number(process.env.PORT || 8000);
@@ -16,6 +17,8 @@ const MIME_TYPES = {
   '.css': 'text/css; charset=UTF-8',
   '.js': 'application/javascript; charset=UTF-8',
   '.json': 'application/json; charset=UTF-8',
+  '.xml': 'application/xml; charset=UTF-8',
+  '.txt': 'text/plain; charset=UTF-8',
   '.png': 'image/png',
   '.jpg': 'image/jpeg',
   '.jpeg': 'image/jpeg',
@@ -28,6 +31,8 @@ const MIME_TYPES = {
   '.ttf': 'font/ttf',
   '.eot': 'application/vnd.ms-fontobject',
 };
+
+const COMPRESSIBLE_EXTS = new Set(['.html', '.htm', '.css', '.js', '.json', '.xml', '.txt', '.svg']);
 
 const SWV_SCHEMA = {
   version: 'SWV Core 2026-09-20',
@@ -52,6 +57,7 @@ function sendJson(res, statusCode, payload) {
   res.writeHead(statusCode, {
     'Content-Type': 'application/json; charset=UTF-8',
     'Content-Length': body.length,
+    'Cache-Control': 'no-store',
     'X-Content-Type-Options': 'nosniff',
   });
   res.end(body);
@@ -194,11 +200,20 @@ function saveSubmission(record) {
   fs.writeFileSync(SUBMISSIONS_FILE, JSON.stringify(list, null, 2) + '\n', 'utf8');
 }
 
+function getCacheHeader(pathname, ext) {
+  if (ext === '.html' || ext === '.htm' || ext === '.xml' || ext === '.txt') {
+    return 'public, max-age=0, must-revalidate';
+  }
+  if (pathname.startsWith('/wp-content/') || pathname.startsWith('/wp-includes/') || pathname.startsWith('/assets/')) {
+    return 'public, max-age=31536000, immutable';
+  }
+  return 'public, max-age=86400';
+}
+
 const server = http.createServer((req, res) => {
   const reqUrl = new URL(req.url, `http://${req.headers.host || 'localhost'}`);
   let pathname = decodeURIComponent(reqUrl.pathname);
 
-  // Contact Form 7 API endpoints (Node.js handler)
   if (pathname === '/contact-handler.php') {
     const route = reqUrl.searchParams.get('route') || '';
     if (req.method === 'GET' && /^\/?contact-form-7\/v1\/contact-forms\/\d+\/feedback\/schema$/.test(route)) {
@@ -234,7 +249,6 @@ const server = http.createServer((req, res) => {
     return sendJson(res, 404, { code: 'not_found', message: 'Endpoint not found.' });
   }
 
-  // Block direct access to private data directory
   if (pathname === '/data' || pathname.startsWith('/data/')) {
     res.writeHead(403, { 'Content-Type': 'text/plain; charset=UTF-8' });
     return res.end('Forbidden');
@@ -255,12 +269,46 @@ const server = http.createServer((req, res) => {
       res.writeHead(404, { 'Content-Type': 'text/plain; charset=UTF-8' });
       return res.end('Not Found');
     }
+
     const ext = path.extname(safePath).toLowerCase();
-    res.writeHead(200, {
+    const etag = `"${stats.size.toString(16)}-${Math.floor(stats.mtimeMs).toString(16)}"`;
+    if (req.headers['if-none-match'] === etag) {
+      res.writeHead(304, {
+        ETag: etag,
+        'Cache-Control': getCacheHeader(pathname, ext),
+      });
+      return res.end();
+    }
+
+    const headers = {
       'Content-Type': MIME_TYPES[ext] || 'application/octet-stream',
-      'Content-Length': stats.size,
-    });
-    fs.createReadStream(safePath).pipe(res);
+      'Cache-Control': getCacheHeader(pathname, ext),
+      ETag: etag,
+      'X-Content-Type-Options': 'nosniff',
+      'Referrer-Policy': 'strict-origin-when-cross-origin',
+    };
+
+    const acceptEncoding = String(req.headers['accept-encoding'] || '');
+    const stream = fs.createReadStream(safePath);
+
+    if (COMPRESSIBLE_EXTS.has(ext) && stats.size >= 512) {
+      if (acceptEncoding.includes('br')) {
+        headers['Content-Encoding'] = 'br';
+        headers['Vary'] = 'Accept-Encoding';
+        res.writeHead(200, headers);
+        return stream.pipe(zlib.createBrotliCompress()).pipe(res);
+      }
+      if (acceptEncoding.includes('gzip')) {
+        headers['Content-Encoding'] = 'gzip';
+        headers['Vary'] = 'Accept-Encoding';
+        res.writeHead(200, headers);
+        return stream.pipe(zlib.createGzip()).pipe(res);
+      }
+    }
+
+    headers['Content-Length'] = stats.size;
+    res.writeHead(200, headers);
+    stream.pipe(res);
   });
 });
 
