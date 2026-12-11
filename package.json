@@ -1,0 +1,10 @@
+{
+  "name": "apcpa2",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local Node.js server for Abhishek Patel, CPA, PLLC website copy",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
